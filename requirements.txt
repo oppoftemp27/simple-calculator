@@ -1,0 +1,3 @@
+# Simple Calculator Requirements
+# Minimal dependencies - runs with Python standard library only
+# No external packages required for basic functionality
